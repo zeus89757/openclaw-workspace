@@ -1,0 +1,59 @@
+# Credentials & Secrets
+*.key
+*.pem
+*.p12
+*.password
+*.secret
+.credentials/
+*.env
+.env
+.env.*
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OpenClaw internal
+*.trajectory.jsonl
+*.jsonl.*
+*.trajectory-path.json
+*.checkpoint
+.openclaw/agents/*/
+.openclaw/cache/
+.openclaw/tasks/
+.openclaw/logs/
+/tmp/
+*.lock
+.session*
+
+# Memory sensitive (keep private)
+memory/working-buffer.md
+*.reset
+*.lock
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup
+*backup*
+*.bak
+*.old
+
+# Logs
+*.log
+logs/
+
+# Dummy folders
+# keep empty folder with .gitkeep
+
+# Daily memory and dreaming contains secrets
+memory/
